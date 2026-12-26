@@ -1,331 +1,159 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Megaplex | Make Ideas Move</title>
-    <meta
-      name="description"
-      content="Megaplex builds ideas with purpose, clarity and momentum."
-    />
-    <meta name="theme-color" content="#050a0d" />
-    <link rel="canonical" href="https://megaplex.it.com/" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23050a0d%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 fill=%22%235edfff%22 font-family=%22Arial%22 font-size=%2228%22 font-weight=%22700%22>M</text></svg>"
-    />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://megaplex.it.com/" />
-    <meta property="og:title" content="Megaplex | Make Ideas Move" />
-    <meta
-      property="og:description"
-      content="Megaplex builds ideas with purpose, clarity and momentum."
-    />
-    <meta property="og:image" content="https://megaplex.it.com/assets/og.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Megaplex | Make Ideas Move" />
-    <meta
-      name="twitter:description"
-      content="Megaplex builds ideas with purpose, clarity and momentum."
-    />
-    <meta name="twitter:image" content="https://megaplex.it.com/assets/og.png" />
-
-    <style>
-      :root {
-        color-scheme: dark;
-        --white: #f7fbff;
-        --soft-white: rgba(247, 251, 255, 0.68);
-        --accent: #5edfff;
-        --line: rgba(255, 255, 255, 0.16);
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        width: 100%;
-        height: 100%;
-        margin: 0;
-        overflow: hidden;
-        background: #050a0d;
-      }
-
-      body {
-        color: var(--white);
-        font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", sans-serif;
-      }
-
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-
-      .page {
-        position: relative;
-        isolation: isolate;
-        display: flex;
-        width: 100%;
-        min-height: 100vh;
-        min-height: 100svh;
-        flex-direction: column;
-        overflow: hidden;
-        padding: clamp(24px, 4vw, 58px) clamp(22px, 6vw, 92px);
-      }
-
-      .backdrop {
-        position: absolute;
-        z-index: -2;
-        inset: -3%;
-        background: url("assets/megaplex-hero.png") 62% center / cover no-repeat;
-        animation: drift 18s ease-in-out infinite alternate;
-        will-change: transform;
-      }
-
-      .page::before {
-        position: absolute;
-        z-index: -1;
-        inset: 0;
-        background:
-          linear-gradient(90deg, rgba(3, 7, 10, 0.96) 0%, rgba(3, 7, 10, 0.78) 37%, rgba(3, 7, 10, 0.18) 72%),
-          linear-gradient(0deg, rgba(3, 7, 10, 0.72) 0%, transparent 42%, rgba(3, 7, 10, 0.3) 100%);
-        content: "";
-      }
-
-      .header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        animation: reveal 0.8s ease-out both;
-      }
-
-      .logo {
-        font-size: 0.9rem;
-        font-weight: 750;
-        letter-spacing: 0.22em;
-      }
-
-      .status {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        color: var(--soft-white);
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-
-      .status::before {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: var(--accent);
-        box-shadow: 0 0 0 0 rgba(94, 223, 255, 0.52);
-        content: "";
-        animation: pulse 2.4s ease-out infinite;
-      }
-
-      .hero {
-        display: flex;
-        max-width: 850px;
-        flex: 1;
-        flex-direction: column;
-        justify-content: center;
-        padding-bottom: 2vh;
-      }
-
-      h1 {
-        max-width: 780px;
-        margin: 0;
-        font-size: clamp(3.8rem, 8.7vw, 8.8rem);
-        font-weight: 650;
-        letter-spacing: -0.075em;
-        line-height: 0.88;
-      }
-
-      h1 span {
-        display: block;
-        color: var(--accent);
-      }
-
-      .line {
-        display: block;
-        overflow: hidden;
-      }
-
-      .line:first-child > span {
-        color: var(--white);
-      }
-
-      .line > span {
-        display: block;
-        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-      }
-
-      .line:nth-child(2) > span {
-        animation-delay: 0.12s;
-      }
-
-      .intro {
-        max-width: 420px;
-        margin: clamp(24px, 3vh, 34px) 0 0;
-        color: var(--soft-white);
-        font-size: clamp(1rem, 1.25vw, 1.15rem);
-        line-height: 1.65;
-        animation: reveal 0.8s 0.42s ease-out both;
-      }
-
-      .footer {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        color: rgba(247, 251, 255, 0.48);
-        font-size: 0.72rem;
-        letter-spacing: 0.1em;
-        animation: reveal 0.8s 0.58s ease-out both;
-      }
-
-      .footer p {
-        margin: 0;
-      }
-
-      .footer-line {
-        width: clamp(46px, 8vw, 120px);
-        height: 1px;
-        margin-right: auto;
-        margin-left: 18px;
-        background: var(--line);
-      }
-
-      @keyframes rise {
-        from {
-          opacity: 0;
-          transform: translateY(110%);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      @keyframes reveal {
-        from {
-          opacity: 0;
-          transform: translateY(10px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      @keyframes drift {
-        from {
-          transform: scale(1.03) translate3d(-0.5%, 0, 0);
-        }
-        to {
-          transform: scale(1.09) translate3d(0.8%, -0.5%, 0);
-        }
-      }
-
-      @keyframes pulse {
-        0% {
-          box-shadow: 0 0 0 0 rgba(94, 223, 255, 0.5);
-        }
-        65%,
-        100% {
-          box-shadow: 0 0 0 9px rgba(94, 223, 255, 0);
-        }
-      }
-
-      @media (max-width: 720px) {
-        .page {
-          padding: 24px;
-        }
-
-        .backdrop {
-          background-position: 67% center;
-        }
-
-        .page::before {
-          background:
-            linear-gradient(90deg, rgba(3, 7, 10, 0.9), rgba(3, 7, 10, 0.42)),
-            linear-gradient(0deg, rgba(3, 7, 10, 0.88) 0%, transparent 55%, rgba(3, 7, 10, 0.4) 100%);
-        }
-
-        .status {
-          font-size: 0.65rem;
-          letter-spacing: 0.1em;
-        }
-
-        h1 {
-          font-size: clamp(3.7rem, 18vw, 6.4rem);
-        }
-
-        .intro {
-          max-width: 320px;
-          font-size: 1rem;
-        }
-
-        .footer-line {
-          display: none;
-        }
-      }
-
-      @media (max-height: 590px) {
-        .page {
-          padding-top: 20px;
-          padding-bottom: 20px;
-        }
-
-        h1 {
-          font-size: clamp(3.4rem, 10vw, 6.4rem);
-        }
-
-        .intro {
-          margin-top: 18px;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        *,
-        *::before,
-        *::after {
-          animation-duration: 0.01ms !important;
-          animation-iteration-count: 1 !important;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <main class="page">
-      <div class="backdrop" aria-hidden="true"></div>
-
-      <header class="header">
-        <a class="logo" href="./" aria-label="Megaplex home">MEGAPLEX</a>
-        <div class="status">Coming soon</div>
-      </header>
-
-      <section class="hero" aria-labelledby="hero-title">
-        <h1 id="hero-title">
-          <span class="line"><span>Make ideas</span></span>
-          <span class="line"><span>move.</span></span>
-        </h1>
-        <p class="intro">Building bold ideas with purpose, clarity and momentum.</p>
-      </section>
-
-      <footer class="footer">
-        <p>Megaplex © 2026</p>
-        <span class="footer-line" aria-hidden="true"></span>
-        <p>megaplex.it.com</p>
-      </footer>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Megaplex | Make Ideas Move</title>
+<meta name="description" content="Megaplex builds and operates brands in Malaysia. We use technology to make selling, taking orders and delivering products simpler.">
+<meta name="theme-color" content="#050A0D">
+<link rel="canonical" href="https://megaplex.it.com/">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIgp3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSItNzYgLTEwMSA1MTIgNTEyIj4KPHJlY3QgeD0iLTc2IiB5PSItMTAxIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzA1MEEwRCIvPgo8cGF0aCBmaWxsPSIjNUVERkZGIiBkPSJNMCAwTDI2NiAxNjZWMjUzTDgyIDEzNlYzMTBIMFogTTIwMCAxMTJMMzYwIDBWMzEwSDI4MFYxNDJMMjY0IDE1M1ogTTk2IDE4NUwxNjggMjI4TDk2IDI3OVoiLz4KPC9zdmc+Cg==">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Manrope:wght@700&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050a0d;color:#f7fbff;font:400 16px/1.6 Inter,Arial,sans-serif}
+header,section,footer{width:min(86%,1320px);margin:auto}
+header,footer,.hero,.steps{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:28px 0;color:#afc0ca;font-size:14px}
+header{border-bottom:1px solid #203038}
+header svg{display:block;width:185px;height:auto}
+a{color:#5edfff;text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{min-height:calc(100svh - 99px);padding:70px 0;position:relative}
+main{overflow:hidden}
+.copy{position:relative;z-index:1;width:55%}
+h1,h2,h3{font-family:Manrope,Arial,sans-serif;line-height:1.04;letter-spacing:-.055em;margin:0}
+h1{font-size:min(8.3vw,128px)}
+span,small{color:#5edfff}
+p{color:#b8c7cf}
+.copy p{font-size:clamp(17px,1.38vw,21px);max-width:29em;margin:30px 0 36px}
+.button{display:inline-flex;gap:32px;align-items:center;padding:15px 24px;border-radius:40px;background:#5edfff;color:#050a0d;font-weight:600}
+.button:hover{background:#f7fbff;text-decoration:none}
+.art{position:absolute;width:78%;right:-24%;top:50%;transform:translateY(-50%);background:radial-gradient(ellipse,#07475777,transparent 66%);pointer-events:none}
+#work,footer{border-top:1px solid #203038}
+#work{padding:90px 0}
+h2{font-size:clamp(40px,5vw,76px)}
+.steps{gap:6%;align-items:start;margin-top:60px}
+article{flex:1;border-top:1px solid #30434c;padding-top:20px}
+small{font:14px monospace}
+h3{font-size:27px;margin-top:24px;letter-spacing:-.03em}
+@media(max-width:760px){
+header svg{width:160px}
+header,footer{font-size:12px;padding:22px 0}
+.hero,.steps{display:block;min-height:0}
+.hero{padding:58px 0 0}
+.copy{width:auto}
+h1{font-size:15vw}
+.copy p{margin:22px 0 26px}
+.art{position:relative;display:block;width:135%;right:18%;transform:none;margin:-6% 0}
+#work{padding:54px 0}
+.steps{margin-top:36px}
+article+article{margin-top:32px}
+}
+</style>
+</head>
+<body id="top">
+<header><a href="#top" aria-label="Megaplex home"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+width="3640" height="750" viewBox="-32 -32 1820 375">
+<path fill="#5EDFFF" d="M0 0L266 166V253L82 136V310H0Z M200 112L360 0V310H280V142L264 153Z M96 185L168 228L96 279Z"/>
+<g fill="#F7FBFF" fill-rule="evenodd" transform="translate(441 72)">
+<path d="M0 161V0H44L97 75L150 0H194V161H149V72L107 130H87L45 72V161Z"/>
+<path id="e" d="M220 0H346V35H264V61H336V95H264V126H346V161H220Z"/>
+<path d="M514 27L482 51C459 22 398 28 398 81C398 140 474 137 480 100H442V68H525V84C525 192 352 193 352 81C352 -10 466 -30 514 27Z"/>
+<path d="M520 161L588 0H638L706 161H659L647 130H579L567 161Z M592 96H634L613 42Z"/>
+<path d="M713 161V0H789C871 0 872 113 789 113H758V161Z M758 36V77H783C816 77 816 36 783 36Z"/>
+<path d="M866 0H911V122H985V161H866Z"/>
+<use xlink:href="#e" x="777"/>
+<path d="M1136 0H1190L1222 46L1255 0H1309L1249 76L1314 161H1260L1222 108L1183 161H1130L1195 76Z"/>
+</g>
+</svg>
+</a>Malaysia</header>
+<main>
+<section class="hero">
+<div class="copy">
+<h1>Make ideas<br><span>move.</span></h1>
+<p>Megaplex builds and operates brands in Malaysia. We use technology to make selling, taking orders and delivering products simpler.</p>
+<a class="button" href="#work">How we work <b aria-hidden="true">↓</b></a>
+</div>
+<svg class="art" viewBox="0 0 900 680" aria-hidden="true">
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x2="935"><stop stop-color="#5edfff" stop-opacity="0"/><stop offset=".32" stop-color="#1989af"/><stop offset=".57" stop-color="#91faff"/><stop offset=".8" stop-color="#17aed6"/><stop offset="1" stop-color="#126789"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#flow)" stroke-width="1.2">
+<path d="M0 500 C300 660 300 -160 550 190 S820 550 935 225"/>
+<path d="M0 497 C300 652 300 -150 550 195 S820 541 935 223"/>
+<path d="M0 494 C300 644 300 -140 550 200 S820 532 935 221"/>
+<path d="M0 491 C300 636 300 -130 550 205 S820 523 935 219"/>
+<path d="M0 488 C300 628 300 -120 550 210 S820 514 935 217"/>
+<path d="M0 485 C300 620 300 -110 550 215 S820 505 935 215"/>
+<path d="M0 482 C300 612 300 -100 550 220 S820 496 935 213"/>
+<path d="M0 479 C300 604 300 -90 550 225 S820 487 935 211"/>
+<path d="M0 476 C300 596 300 -80 550 230 S820 478 935 209"/>
+<path d="M0 473 C300 588 300 -70 550 235 S820 469 935 207"/>
+<path d="M0 470 C300 580 300 -60 550 240 S820 460 935 205"/>
+<path d="M0 467 C300 572 300 -50 550 245 S820 451 935 203"/>
+<path d="M0 464 C300 564 300 -40 550 250 S820 442 935 201"/>
+<path d="M0 461 C300 556 300 -30 550 255 S820 433 935 199"/>
+<path d="M0 458 C300 548 300 -20 550 260 S820 424 935 197"/>
+<path d="M0 455 C300 540 300 -10 550 265 S820 415 935 195"/>
+<path d="M0 452 C300 532 300 0 550 270 S820 406 935 193"/>
+<path d="M0 449 C300 524 300 10 550 275 S820 397 935 191"/>
+<path d="M0 446 C300 516 300 20 550 280 S820 388 935 189"/>
+<path d="M0 443 C300 508 300 30 550 285 S820 379 935 187"/>
+<path d="M0 440 C300 500 300 40 550 290 S820 370 935 185"/>
+<path d="M0 437 C300 492 300 50 550 295 S820 361 935 183"/>
+<path d="M0 434 C300 484 300 60 550 300 S820 352 935 181"/>
+<path d="M0 431 C300 476 300 70 550 305 S820 343 935 179"/>
+<path d="M0 428 C300 468 300 80 550 310 S820 334 935 177"/>
+<path d="M0 425 C300 460 300 90 550 315 S820 325 935 175"/>
+<path d="M0 422 C300 452 300 100 550 320 S820 316 935 173"/>
+<path d="M0 419 C300 444 300 110 550 325 S820 307 935 171"/>
+<path d="M0 416 C300 436 300 120 550 330 S820 298 935 169"/>
+<path d="M0 413 C300 428 300 130 550 335 S820 289 935 167"/>
+<path d="M0 410 C300 420 300 140 550 340 S820 280 935 165"/>
+<path d="M0 407 C300 412 300 150 550 345 S820 271 935 163"/>
+<path d="M0 404 C300 404 300 160 550 350 S820 262 935 161"/>
+<path d="M0 401 C300 396 300 170 550 355 S820 253 935 159"/>
+<path d="M0 398 C300 388 300 180 550 360 S820 244 935 157"/>
+<path d="M0 395 C300 380 300 190 550 365 S820 235 935 155"/>
+<path d="M0 392 C300 372 300 200 550 370 S820 226 935 153"/>
+<path d="M0 389 C300 364 300 210 550 375 S820 217 935 151"/>
+<path d="M0 386 C300 356 300 220 550 380 S820 208 935 149"/>
+<path d="M0 383 C300 348 300 230 550 385 S820 199 935 147"/>
+<path d="M0 380 C300 340 300 240 550 390 S820 190 935 145"/>
+<path d="M0 377 C300 332 300 250 550 395 S820 181 935 143"/>
+<path d="M0 374 C300 324 300 260 550 400 S820 172 935 141"/>
+<path d="M0 371 C300 316 300 270 550 405 S820 163 935 139"/>
+<path d="M0 368 C300 308 300 280 550 410 S820 154 935 137"/>
+<path d="M0 365 C300 300 300 290 550 415 S820 145 935 135"/>
+<path d="M0 362 C300 292 300 300 550 420 S820 136 935 133"/>
+<path d="M0 359 C300 284 300 310 550 425 S820 127 935 131"/>
+<path d="M0 356 C300 276 300 320 550 430 S820 118 935 129"/>
+<path d="M0 353 C300 268 300 330 550 435 S820 109 935 127"/>
+<path d="M0 350 C300 260 300 340 550 440 S820 100 935 125"/>
+<path d="M0 347 C300 252 300 350 550 445 S820 91 935 123"/>
+<path d="M0 344 C300 244 300 360 550 450 S820 82 935 121"/>
+<path d="M0 341 C300 236 300 370 550 455 S820 73 935 119"/>
+<path d="M0 338 C300 228 300 380 550 460 S820 64 935 117"/>
+<path d="M0 335 C300 220 300 390 550 465 S820 55 935 115"/>
+<path d="M0 332 C300 212 300 400 550 470 S820 46 935 113"/>
+<path d="M0 329 C300 204 300 410 550 475 S820 37 935 111"/>
+<path d="M0 326 C300 196 300 420 550 480 S820 28 935 109"/>
+<path d="M0 323 C300 188 300 430 550 485 S820 19 935 107"/>
+<path d="M0 320 C300 180 300 440 550 490 S820 10 935 105"/>
+<path d="M0 317 C300 172 300 450 550 495 S820 1 935 103"/>
+<path d="M0 314 C300 164 300 460 550 500 S820 -8 935 101"/>
+<path d="M0 311 C300 156 300 470 550 505 S820 -17 935 99"/>
+</g></svg>
+</section>
+<section id="work">
+<h2>How we work<span>.</span></h2>
+<div class="steps">
+<article><small>01</small><h3>Build the brand</h3><p>We give each brand its own look and voice, from the first product photo to the label on the box.</p></article>
+<article><small>02</small><h3>Simplify orders</h3><p>We bring product choices, quantities and delivery details together so each order is easy to check.</p></article>
+<article><small>03</small><h3>Plan delivery</h3><p>We group orders by destination and delivery window so the team knows what to pack and when to send it.</p></article>
+</div></section>
+</main>
+<footer>© 2026 Megaplex Enterprise<a href="#top">Back to top ↑</a></footer>
+</body>
 </html>
