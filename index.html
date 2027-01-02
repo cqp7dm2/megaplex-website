@@ -9,151 +9,59 @@
 <link rel="canonical" href="https://megaplex.it.com/">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIgp3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSItNzYgLTEwMSA1MTIgNTEyIj4KPHJlY3QgeD0iLTc2IiB5PSItMTAxIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzA1MEEwRCIvPgo8cGF0aCBmaWxsPSIjNUVERkZGIiBkPSJNMCAwTDI2NiAxNjZWMjUzTDgyIDEzNlYzMTBIMFogTTIwMCAxMTJMMzYwIDBWMzEwSDI4MFYxNDJMMjY0IDE1M1ogTTk2IDE4NUwxNjggMjI4TDk2IDI3OVoiLz4KPC9zdmc+Cg==">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Manrope:wght@700&amp;display=swap">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#050a0d;color:#f7fbff;font:400 16px/1.6 Inter,Arial,sans-serif}
-header,section,footer{width:min(86%,1320px);margin:auto}
-header,footer,.hero,.steps{display:flex;align-items:center;justify-content:space-between}
-header,footer{padding:28px 0;color:#afc0ca;font-size:14px}
-header{border-bottom:1px solid #203038}
-header svg{display:block;width:185px;height:auto}
-a{color:#5edfff;text-decoration:none}
-a:hover{text-decoration:underline}
-.hero{min-height:calc(100svh - 99px);padding:70px 0;position:relative}
-main{overflow:hidden}
-.copy{position:relative;z-index:1;width:55%}
-h1,h2,h3{font-family:Manrope,Arial,sans-serif;line-height:1.04;letter-spacing:-.055em;margin:0}
-h1{font-size:min(8.3vw,128px)}
-span,small{color:#5edfff}
-p{color:#b8c7cf}
-.copy p{font-size:clamp(17px,1.38vw,21px);max-width:29em;margin:30px 0 36px}
-.button{display:inline-flex;gap:32px;align-items:center;padding:15px 24px;border-radius:40px;background:#5edfff;color:#050a0d;font-weight:600}
-.button:hover{background:#f7fbff;text-decoration:none}
-.art{position:absolute;width:78%;right:-24%;top:50%;transform:translateY(-50%);background:radial-gradient(ellipse,#07475777,transparent 66%);pointer-events:none}
-#work,footer{border-top:1px solid #203038}
-#work{padding:90px 0}
-h2{font-size:clamp(40px,5vw,76px)}
-.steps{gap:6%;align-items:start;margin-top:60px}
-article{flex:1;border-top:1px solid #30434c;padding-top:20px}
-small{font:14px monospace}
-h3{font-size:27px;margin-top:24px;letter-spacing:-.03em}
-@media(max-width:760px){
-header svg{width:160px}
-header,footer{font-size:12px;padding:22px 0}
-.hero,.steps{display:block;min-height:0}
-.hero{padding:58px 0 0}
-.copy{width:auto}
-h1{font-size:15vw}
-.copy p{margin:22px 0 26px}
-.art{position:relative;display:block;width:135%;right:18%;transform:none;margin:-6% 0}
-#work{padding:54px 0}
-.steps{margin-top:36px}
-article+article{margin-top:32px}
+<style>*{box-sizing:border-box}body{margin:0;color:#f7fbff;background:#050a0d;font:16px/1.6 Inter,Arial,sans-serif}header,footer,section{width:min(87%,1200px);margin:auto}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:30px;font-size:14px}header,footer{padding:25px 0}img{display:block}a{color:inherit;text-decoration:none}a:hover,a:focus-visible,b,small{color:#5edfff}small{font:12px monospace;letter-spacing:.12em;text-transform:uppercase}section,footer{border-top:1px solid #23343c}section{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:85px 0;gap:5%}h1,h2,h3{font-family:Manrope,Arial,sans-serif;letter-spacing:-.055em;line-height:1.05;margin:22px 0}h1{font-size:clamp(60px,7.7vw,106px)}h2{font-size:clamp(40px,4vw,64px)}h3{font-size:29px}p,footer{color:#afc0ca}p{max-width:465px;margin:0 0 24px}.action{display:inline-block;background:#5edfff;color:#050a0d;border-radius:40px;padding:13px 23px;font-weight:600;font-size:14px}.action:hover,.action:focus-visible{background:white;color:black}svg{width:100%;background:radial-gradient(closest-side,#08313e,transparent)}#work{display:block}article{display:grid;grid-template-columns:10% 40% 50%;align-items:baseline;border-bottom:1px solid #23343c;padding:14px 0}article:last-child{border:none}article p{margin:10px 0}summary{cursor:pointer;padding:16px 0;border-top:1px solid #32424a}summary::marker{color:#5edfff}
+@media(max-width:740px){section{grid-template-columns:1fr;gap:22px;padding:50px 0}nav{gap:14px;font-size:13px}header img{width:160px}header,footer{gap:10px;flex-wrap:wrap}article{display:block;padding:22px 0}h3{margin:10px 0}svg{width:88%;margin:auto}footer{font-size:12px}}
+#approach,#focus{display:block}
+#approach h2{font-size:clamp(42px,6.5vw,90px);margin-bottom:48px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+.steps div{border-top:2px solid #5edfff;padding-top:25px}
+.light{background:#f7fbff;color:#050a0d}
+.light section{border:0;align-items:start}
+.light p{color:#35464e}.light small{color:#00677b}
+.light h3{margin:0 0 12px}.light p:last-child{margin:0}
+#focus details{padding:10px 0}
+summary{font:700 clamp(21px,3vw,32px) Manrope,Arial;letter-spacing:-.035em;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';float:right;color:#5edfff}
+details[open] summary:after{content:'−'}
+#focus p{max-width:700px}
+#focus h2{margin-bottom:38px}
+nav a{white-space:nowrap}
+footer a{color:#5edfff}
+@media(max-width:740px){header{flex-direction:column;align-items:start;gap:22px}nav{width:100%;gap:5px}.steps{display:block}.steps div{padding:17px 0 4px}#approach h2{margin-bottom:28px}.light section{gap:10px}#focus summary{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+svg path{animation:flow 1.5s ease-out backwards;stroke-dasharray:2000}
+@keyframes flow{from{stroke-dashoffset:2000}}
+.action{transition:transform .25s}.action:hover{transform:translateY(-3px)}
 }
-</style>
-</head>
-<body id="top">
-<header><a href="#top" aria-label="Megaplex home"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-width="3640" height="750" viewBox="-32 -32 1820 375">
-<path fill="#5EDFFF" d="M0 0L266 166V253L82 136V310H0Z M200 112L360 0V310H280V142L264 153Z M96 185L168 228L96 279Z"/>
-<g fill="#F7FBFF" fill-rule="evenodd" transform="translate(441 72)">
-<path d="M0 161V0H44L97 75L150 0H194V161H149V72L107 130H87L45 72V161Z"/>
-<path id="e" d="M220 0H346V35H264V61H336V95H264V126H346V161H220Z"/>
-<path d="M514 27L482 51C459 22 398 28 398 81C398 140 474 137 480 100H442V68H525V84C525 192 352 193 352 81C352 -10 466 -30 514 27Z"/>
-<path d="M520 161L588 0H638L706 161H659L647 130H579L567 161Z M592 96H634L613 42Z"/>
-<path d="M713 161V0H789C871 0 872 113 789 113H758V161Z M758 36V77H783C816 77 816 36 783 36Z"/>
-<path d="M866 0H911V122H985V161H866Z"/>
-<use xlink:href="#e" x="777"/>
-<path d="M1136 0H1190L1222 46L1255 0H1309L1249 76L1314 161H1260L1222 108L1183 161H1130L1195 76Z"/>
-</g>
-</svg>
-</a>Malaysia</header>
-<main>
-<section class="hero">
-<div class="copy">
-<h1>Make ideas<br><span>move.</span></h1>
-<p>Megaplex builds and operates brands in Malaysia. We use technology to make selling, taking orders and delivering products simpler.</p>
-<a class="button" href="#work">How we work <b aria-hidden="true">↓</b></a>
-</div>
-<svg class="art" viewBox="0 0 900 680" aria-hidden="true">
-<defs>
-<linearGradient id="flow" gradientUnits="userSpaceOnUse" x2="935"><stop stop-color="#5edfff" stop-opacity="0"/><stop offset=".32" stop-color="#1989af"/><stop offset=".57" stop-color="#91faff"/><stop offset=".8" stop-color="#17aed6"/><stop offset="1" stop-color="#126789"/></linearGradient>
-</defs>
-<g fill="none" stroke="url(#flow)" stroke-width="1.2">
-<path d="M0 500 C300 660 300 -160 550 190 S820 550 935 225"/>
-<path d="M0 497 C300 652 300 -150 550 195 S820 541 935 223"/>
-<path d="M0 494 C300 644 300 -140 550 200 S820 532 935 221"/>
-<path d="M0 491 C300 636 300 -130 550 205 S820 523 935 219"/>
-<path d="M0 488 C300 628 300 -120 550 210 S820 514 935 217"/>
-<path d="M0 485 C300 620 300 -110 550 215 S820 505 935 215"/>
-<path d="M0 482 C300 612 300 -100 550 220 S820 496 935 213"/>
-<path d="M0 479 C300 604 300 -90 550 225 S820 487 935 211"/>
-<path d="M0 476 C300 596 300 -80 550 230 S820 478 935 209"/>
-<path d="M0 473 C300 588 300 -70 550 235 S820 469 935 207"/>
-<path d="M0 470 C300 580 300 -60 550 240 S820 460 935 205"/>
-<path d="M0 467 C300 572 300 -50 550 245 S820 451 935 203"/>
-<path d="M0 464 C300 564 300 -40 550 250 S820 442 935 201"/>
-<path d="M0 461 C300 556 300 -30 550 255 S820 433 935 199"/>
-<path d="M0 458 C300 548 300 -20 550 260 S820 424 935 197"/>
-<path d="M0 455 C300 540 300 -10 550 265 S820 415 935 195"/>
-<path d="M0 452 C300 532 300 0 550 270 S820 406 935 193"/>
-<path d="M0 449 C300 524 300 10 550 275 S820 397 935 191"/>
-<path d="M0 446 C300 516 300 20 550 280 S820 388 935 189"/>
-<path d="M0 443 C300 508 300 30 550 285 S820 379 935 187"/>
-<path d="M0 440 C300 500 300 40 550 290 S820 370 935 185"/>
-<path d="M0 437 C300 492 300 50 550 295 S820 361 935 183"/>
-<path d="M0 434 C300 484 300 60 550 300 S820 352 935 181"/>
-<path d="M0 431 C300 476 300 70 550 305 S820 343 935 179"/>
-<path d="M0 428 C300 468 300 80 550 310 S820 334 935 177"/>
-<path d="M0 425 C300 460 300 90 550 315 S820 325 935 175"/>
-<path d="M0 422 C300 452 300 100 550 320 S820 316 935 173"/>
-<path d="M0 419 C300 444 300 110 550 325 S820 307 935 171"/>
-<path d="M0 416 C300 436 300 120 550 330 S820 298 935 169"/>
-<path d="M0 413 C300 428 300 130 550 335 S820 289 935 167"/>
-<path d="M0 410 C300 420 300 140 550 340 S820 280 935 165"/>
-<path d="M0 407 C300 412 300 150 550 345 S820 271 935 163"/>
-<path d="M0 404 C300 404 300 160 550 350 S820 262 935 161"/>
-<path d="M0 401 C300 396 300 170 550 355 S820 253 935 159"/>
-<path d="M0 398 C300 388 300 180 550 360 S820 244 935 157"/>
-<path d="M0 395 C300 380 300 190 550 365 S820 235 935 155"/>
-<path d="M0 392 C300 372 300 200 550 370 S820 226 935 153"/>
-<path d="M0 389 C300 364 300 210 550 375 S820 217 935 151"/>
-<path d="M0 386 C300 356 300 220 550 380 S820 208 935 149"/>
-<path d="M0 383 C300 348 300 230 550 385 S820 199 935 147"/>
-<path d="M0 380 C300 340 300 240 550 390 S820 190 935 145"/>
-<path d="M0 377 C300 332 300 250 550 395 S820 181 935 143"/>
-<path d="M0 374 C300 324 300 260 550 400 S820 172 935 141"/>
-<path d="M0 371 C300 316 300 270 550 405 S820 163 935 139"/>
-<path d="M0 368 C300 308 300 280 550 410 S820 154 935 137"/>
-<path d="M0 365 C300 300 300 290 550 415 S820 145 935 135"/>
-<path d="M0 362 C300 292 300 300 550 420 S820 136 935 133"/>
-<path d="M0 359 C300 284 300 310 550 425 S820 127 935 131"/>
-<path d="M0 356 C300 276 300 320 550 430 S820 118 935 129"/>
-<path d="M0 353 C300 268 300 330 550 435 S820 109 935 127"/>
-<path d="M0 350 C300 260 300 340 550 440 S820 100 935 125"/>
-<path d="M0 347 C300 252 300 350 550 445 S820 91 935 123"/>
-<path d="M0 344 C300 244 300 360 550 450 S820 82 935 121"/>
-<path d="M0 341 C300 236 300 370 550 455 S820 73 935 119"/>
-<path d="M0 338 C300 228 300 380 550 460 S820 64 935 117"/>
-<path d="M0 335 C300 220 300 390 550 465 S820 55 935 115"/>
-<path d="M0 332 C300 212 300 400 550 470 S820 46 935 113"/>
-<path d="M0 329 C300 204 300 410 550 475 S820 37 935 111"/>
-<path d="M0 326 C300 196 300 420 550 480 S820 28 935 109"/>
-<path d="M0 323 C300 188 300 430 550 485 S820 19 935 107"/>
-<path d="M0 320 C300 180 300 440 550 490 S820 10 935 105"/>
-<path d="M0 317 C300 172 300 450 550 495 S820 1 935 103"/>
-<path d="M0 314 C300 164 300 460 550 500 S820 -8 935 101"/>
-<path d="M0 311 C300 156 300 470 550 505 S820 -17 935 99"/>
-</g></svg>
-</section>
-<section id="work">
-<h2>How we work<span>.</span></h2>
+</style></head>
+<body id="top"><header><a href="#top"><img width="184" alt="Megaplex" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIgp3aWR0aD0iMzY0MCIgaGVpZ2h0PSI3NTAiIHZpZXdCb3g9Ii0zMiAtMzIgMTgyMCAzNzUiPgo8cGF0aCBmaWxsPSIjNUVERkZGIiBkPSJNMCAwTDI2NiAxNjZWMjUzTDgyIDEzNlYzMTBIMFogTTIwMCAxMTJMMzYwIDBWMzEwSDI4MFYxNDJMMjY0IDE1M1ogTTk2IDE4NUwxNjggMjI4TDk2IDI3OVoiLz4KPGcgZmlsbD0iI0Y3RkJGRiIgZmlsbC1ydWxlPSJldmVub2RkIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NDEgNzIpIj4KPHBhdGggZD0iTTAgMTYxVjBINDRMOTcgNzVMMTUwIDBIMTk0VjE2MUgxNDlWNzJMMTA3IDEzMEg4N0w0NSA3MlYxNjFaIi8+CjxwYXRoIGlkPSJlIiBkPSJNMjIwIDBIMzQ2VjM1SDI2NFY2MUgzMzZWOTVIMjY0VjEyNkgzNDZWMTYxSDIyMFoiLz4KPHBhdGggZD0iTTUxNCAyN0w0ODIgNTFDNDU5IDIyIDM5OCAyOCAzOTggODFDMzk4IDE0MCA0NzQgMTM3IDQ4MCAxMDBINDQyVjY4SDUyNVY4NEM1MjUgMTkyIDM1MiAxOTMgMzUyIDgxQzM1MiAtMTAgNDY2IC0zMCA1MTQgMjdaIi8+CjxwYXRoIGQ9Ik01MjAgMTYxTDU4OCAwSDYzOEw3MDYgMTYxSDY1OUw2NDcgMTMwSDU3OUw1NjcgMTYxWiBNNTkyIDk2SDYzNEw2MTMgNDJaIi8+CjxwYXRoIGQ9Ik03MTMgMTYxVjBINzg5Qzg3MSAwIDg3MiAxMTMgNzg5IDExM0g3NThWMTYxWiBNNzU4IDM2Vjc3SDc4M0M4MTYgNzcgODE2IDM2IDc4MyAzNloiLz4KPHBhdGggZD0iTTg2NiAwSDkxMVYxMjJIOTg1VjE2MUg4NjZaIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2UiIHg9Ijc3NyIvPgo8cGF0aCBkPSJNMTEzNiAwSDExOTBMMTIyMiA0NkwxMjU1IDBIMTMwOUwxMjQ5IDc2TDEzMTQgMTYxSDEyNjBMMTIyMiAxMDhMMTE4MyAxNjFIMTEzMEwxMTk1IDc2WiIvPgo8L2c+Cjwvc3ZnPgo="></a><nav><a href="#about">Company</a><a href="#work">Our work</a><a href="#approach">Approach</a><a href="#focus">Products</a></nav></header>
+<main><section><div><small>Malaysia &nbsp; / &nbsp; Since 2025</small><h1>Make ideas<br><b>move.</b></h1>
+<p>Megaplex builds and runs consumer brands in Malaysia. Our focus spans small-batch food, seasonal collections and corporate gifts.</p>
+<a class="action" href="#work">Explore our work &nbsp; ↓</a></div><svg aria-hidden="true" viewBox="0 0 600 560" fill="none" stroke="#5EDFFF"><path opacity="0.22" d="M22.0 457.0 L22.0 57.0 Q22.0 34.0 42.0 50.0 L280 235.0 Q300 251.0 320 235.0 L551.0 50.0 Q571.0 34.0 571.0 57.0 L571.0 457.0"/><path opacity="0.2201203125" d="M23.38 456.25 L23.38 59.45 Q23.38 36.45 43.38 52.45 L280 236.55 Q300 252.55 320 236.55 L549.62 52.45 Q569.62 36.45 569.62 59.45 L569.62 456.25"/><path opacity="0.22048125" d="M24.759999999999998 455.5 L24.759999999999998 61.9 Q24.759999999999998 38.9 44.76 54.9 L280 238.1 Q300 254.1 320 238.1 L548.24 54.9 Q568.24 38.9 568.24 61.9 L568.24 455.5"/><path opacity="0.2210828125" d="M26.14 454.75 L26.14 64.35 Q26.14 41.35 46.14 57.35 L280 239.65 Q300 255.65 320 239.65 L546.86 57.35 Q566.86 41.35 566.86 64.35 L566.86 454.75"/><path opacity="0.221925" d="M27.52 454.0 L27.52 66.8 Q27.52 43.8 47.519999999999996 59.8 L280 241.2 Q300 257.2 320 241.2 L545.48 59.8 Q565.48 43.8 565.48 66.8 L565.48 454.0"/><path opacity="0.2230078125" d="M28.9 453.25 L28.9 69.25 Q28.9 46.25 48.9 62.25 L280 242.75 Q300 258.75 320 242.75 L544.1 62.25 Q564.1 46.25 564.1 69.25 L564.1 453.25"/><path opacity="0.22433125" d="M30.28 452.5 L30.28 71.7 Q30.28 48.7 50.28 64.7 L280 244.3 Q300 260.3 320 244.3 L542.72 64.7 Q562.72 48.7 562.72 71.7 L562.72 452.5"/><path opacity="0.2258953125" d="M31.66 451.75 L31.66 74.15 Q31.66 51.150000000000006 51.66 67.15 L280 245.85 Q300 261.85 320 245.85 L541.34 67.15 Q561.34 51.150000000000006 561.34 74.15 L561.34 451.75"/><path opacity="0.2277" d="M33.04 451.0 L33.04 76.6 Q33.04 53.6 53.04 69.6 L280 247.4 Q300 263.4 320 247.4 L539.96 69.6 Q559.96 53.6 559.96 76.6 L559.96 451.0"/><path opacity="0.2297453125" d="M34.42 450.25 L34.42 79.05 Q34.42 56.05 54.42 72.05 L280 248.95 Q300 264.95 320 248.95 L538.58 72.05 Q558.58 56.05 558.58 79.05 L558.58 450.25"/><path opacity="0.23203125" d="M35.8 449.5 L35.8 81.5 Q35.8 58.5 55.8 74.5 L280 250.5 Q300 266.5 320 250.5 L537.2 74.5 Q557.2 58.5 557.2 81.5 L557.2 449.5"/><path opacity="0.23455781250000002" d="M37.18 448.75 L37.18 83.95 Q37.18 60.95 57.18 76.95 L280 252.05 Q300 268.05 320 252.05 L535.82 76.95 Q555.82 60.95 555.82 83.95 L555.82 448.75"/><path opacity="0.237325" d="M38.56 448.0 L38.56 86.4 Q38.56 63.400000000000006 58.56 79.4 L280 253.6 Q300 269.6 320 253.6 L534.44 79.4 Q554.44 63.400000000000006 554.44 86.4 L554.44 448.0"/><path opacity="0.2403328125" d="M39.94 447.25 L39.94 88.85 Q39.94 65.85 59.94 81.85 L280 255.15 Q300 271.15 320 255.15 L533.06 81.85 Q553.06 65.85 553.06 88.85 L553.06 447.25"/><path opacity="0.24358125" d="M41.32 446.5 L41.32 91.30000000000001 Q41.32 68.30000000000001 61.32 84.30000000000001 L280 256.7 Q300 272.7 320 256.7 L531.68 84.30000000000001 Q551.68 68.30000000000001 551.68 91.30000000000001 L551.68 446.5"/><path opacity="0.2470703125" d="M42.7 445.75 L42.7 93.75 Q42.7 70.75 62.7 86.75 L280 258.25 Q300 274.25 320 258.25 L530.3 86.75 Q550.3 70.75 550.3 93.75 L550.3 445.75"/><path opacity="0.2508" d="M44.08 445.0 L44.08 96.2 Q44.08 73.2 64.08 89.2 L280 259.8 Q300 275.8 320 259.8 L528.92 89.2 Q548.92 73.2 548.92 96.2 L548.92 445.0"/><path opacity="0.2547703125" d="M45.459999999999994 444.25 L45.459999999999994 98.65 Q45.459999999999994 75.65 65.46 91.65 L280 261.35 Q300 277.35 320 261.35 L527.54 91.65 Q547.54 75.65 547.54 98.65 L547.54 444.25"/><path opacity="0.25898125" d="M46.839999999999996 443.5 L46.839999999999996 101.1 Q46.839999999999996 78.1 66.84 94.1 L280 262.9 Q300 278.9 320 262.9 L526.16 94.1 Q546.16 78.1 546.16 101.1 L546.16 443.5"/><path opacity="0.2634328125" d="M48.22 442.75 L48.22 103.55000000000001 Q48.22 80.55000000000001 68.22 96.55000000000001 L280 264.45 Q300 280.45 320 264.45 L524.78 96.55000000000001 Q544.78 80.55000000000001 544.78 103.55000000000001 L544.78 442.75"/><path opacity="0.268125" d="M49.599999999999994 442.0 L49.599999999999994 106.0 Q49.599999999999994 83.0 69.6 99.0 L280 266.0 Q300 282.0 320 266.0 L523.4 99.0 Q543.4 83.0 543.4 106.0 L543.4 442.0"/><path opacity="0.2730578125" d="M50.98 441.25 L50.98 108.45 Q50.98 85.45 70.97999999999999 101.45 L280 267.55 Q300 283.55 320 267.55 L522.02 101.45 Q542.02 85.45 542.02 108.45 L542.02 441.25"/><path opacity="0.27823125000000004" d="M52.36 440.5 L52.36 110.9 Q52.36 87.9 72.36 103.9 L280 269.1 Q300 285.1 320 269.1 L520.64 103.9 Q540.64 87.9 540.64 110.9 L540.64 440.5"/><path opacity="0.2836453125" d="M53.739999999999995 439.75 L53.739999999999995 113.35 Q53.739999999999995 90.35 73.74 106.35 L280 270.65 Q300 286.65 320 270.65 L519.26 106.35 Q539.26 90.35 539.26 113.35 L539.26 439.75"/><path opacity="0.2893" d="M55.12 439.0 L55.12 115.80000000000001 Q55.12 92.80000000000001 75.12 108.80000000000001 L280 272.2 Q300 288.2 320 272.2 L517.88 108.80000000000001 Q537.88 92.80000000000001 537.88 115.80000000000001 L537.88 439.0"/><path opacity="0.2951953125" d="M56.5 438.25 L56.5 118.25 Q56.5 95.25 76.5 111.25 L280 273.75 Q300 289.75 320 273.75 L516.5 111.25 Q536.5 95.25 536.5 118.25 L536.5 438.25"/><path opacity="0.30133125" d="M57.879999999999995 437.5 L57.879999999999995 120.7 Q57.879999999999995 97.7 77.88 113.7 L280 275.3 Q300 291.3 320 275.3 L515.12 113.7 Q535.12 97.7 535.12 120.7 L535.12 437.5"/><path opacity="0.3077078125" d="M59.26 436.75 L59.26 123.15 Q59.26 100.15 79.25999999999999 116.15 L280 276.85 Q300 292.85 320 276.85 L513.74 116.15 Q533.74 100.15 533.74 123.15 L533.74 436.75"/><path opacity="0.31432499999999997" d="M60.64 436.0 L60.64 125.60000000000001 Q60.64 102.60000000000001 80.64 118.60000000000001 L280 278.4 Q300 294.4 320 278.4 L512.36 118.60000000000001 Q532.36 102.60000000000001 532.36 125.60000000000001 L532.36 436.0"/><path opacity="0.3211828125" d="M62.019999999999996 435.25 L62.019999999999996 128.05 Q62.019999999999996 105.05000000000001 82.02 121.05000000000001 L280 279.95 Q300 295.95 320 279.95 L510.98 121.05000000000001 Q530.98 105.05000000000001 530.98 128.05 L530.98 435.25"/><path opacity="0.32828124999999997" d="M63.4 434.5 L63.4 130.5 Q63.4 107.5 83.4 123.5 L280 281.5 Q300 297.5 320 281.5 L509.6 123.5 Q529.6 107.5 529.6 130.5 L529.6 434.5"/><path opacity="0.3356203125" d="M64.78 433.75 L64.78 132.95 Q64.78 109.95 84.78 125.95 L280 283.05 Q300 299.05 320 283.05 L508.22 125.95 Q528.22 109.95 528.22 132.95 L528.22 433.75"/><path opacity="0.34320000000000006" d="M66.16 433.0 L66.16 135.4 Q66.16 112.4 86.16 128.4 L280 284.6 Q300 300.6 320 284.6 L506.84000000000003 128.4 Q526.84 112.4 526.84 135.4 L526.84 433.0"/><path opacity="0.3510203125" d="M67.53999999999999 432.25 L67.53999999999999 137.85000000000002 Q67.53999999999999 114.85000000000001 87.53999999999999 130.85000000000002 L280 286.15 Q300 302.15 320 286.15 L505.46 130.85000000000002 Q525.46 114.85000000000001 525.46 137.85000000000002 L525.46 432.25"/><path opacity="0.35908125" d="M68.91999999999999 431.5 L68.91999999999999 140.3 Q68.91999999999999 117.30000000000001 88.91999999999999 133.3 L280 287.7 Q300 303.7 320 287.7 L504.08 133.3 Q524.08 117.30000000000001 524.08 140.3 L524.08 431.5"/><path opacity="0.36738281250000004" d="M70.3 430.75 L70.3 142.75 Q70.3 119.75 90.3 135.75 L280 289.25 Q300 305.25 320 289.25 L502.7 135.75 Q522.7 119.75 522.7 142.75 L522.7 430.75"/><path opacity="0.375925" d="M71.67999999999999 430.0 L71.67999999999999 145.2 Q71.67999999999999 122.2 91.67999999999999 138.2 L280 290.8 Q300 306.8 320 290.8 L501.32 138.2 Q521.32 122.2 521.32 145.2 L521.32 430.0"/><path opacity="0.3847078125" d="M73.06 429.25 L73.06 147.65 Q73.06 124.65 93.06 140.65 L280 292.35 Q300 308.35 320 292.35 L499.94 140.65 Q519.94 124.65 519.94 147.65 L519.94 429.25"/><path opacity="0.39373125" d="M74.44 428.5 L74.44 150.10000000000002 Q74.44 127.10000000000001 94.44 143.10000000000002 L280 293.9 Q300 309.9 320 293.9 L498.56 143.10000000000002 Q518.56 127.10000000000001 518.56 150.10000000000002 L518.56 428.5"/><path opacity="0.4029953125" d="M75.82 427.75 L75.82 152.55 Q75.82 129.55 95.82 145.55 L280 295.45 Q300 311.45 320 295.45 L497.18 145.55 Q517.1800000000001 129.55 517.1800000000001 152.55 L517.1800000000001 427.75"/><path opacity="0.4125" d="M77.19999999999999 427.0 L77.19999999999999 155.0 Q77.19999999999999 132.0 97.19999999999999 148.0 L280 297.0 Q300 313.0 320 297.0 L495.8 148.0 Q515.8 132.0 515.8 155.0 L515.8 427.0"/><path opacity="0.42224531249999997" d="M78.58 426.25 L78.58 157.45 Q78.58 134.45 98.58 150.45 L280 298.55 Q300 314.55 320 298.55 L494.42 150.45 Q514.42 134.45 514.42 157.45 L514.42 426.25"/><path opacity="0.43223125" d="M79.96 425.5 L79.96 159.9 Q79.96 136.9 99.96 152.9 L280 300.1 Q300 316.1 320 300.1 L493.04 152.9 Q513.04 136.9 513.04 159.9 L513.04 425.5"/><path opacity="0.4424578125" d="M81.34 424.75 L81.34 162.35000000000002 Q81.34 139.35000000000002 101.34 155.35000000000002 L280 301.65 Q300 317.65 320 301.65 L491.66 155.35000000000002 Q511.66 139.35000000000002 511.66 162.35000000000002 L511.66 424.75"/><path opacity="0.452925" d="M82.72 424.0 L82.72 164.8 Q82.72 141.8 102.72 157.8 L280 303.2 Q300 319.2 320 303.2 L490.28 157.8 Q510.28 141.8 510.28 164.8 L510.28 424.0"/><path opacity="0.4636328125" d="M84.1 423.25 L84.1 167.25 Q84.1 144.25 104.1 160.25 L280 304.75 Q300 320.75 320 304.75 L488.9 160.25 Q508.9 144.25 508.9 167.25 L508.9 423.25"/><path opacity="0.47458124999999995" d="M85.47999999999999 422.5 L85.47999999999999 169.7 Q85.47999999999999 146.7 105.47999999999999 162.7 L280 306.3 Q300 322.3 320 306.3 L487.52 162.7 Q507.52 146.7 507.52 169.7 L507.52 422.5"/><path opacity="0.4857703125" d="M86.86 421.75 L86.86 172.15 Q86.86 149.15 106.86 165.15 L280 307.85 Q300 323.85 320 307.85 L486.14 165.15 Q506.14 149.15 506.14 172.15 L506.14 421.75"/><path opacity="0.4972" d="M88.24 421.0 L88.24 174.60000000000002 Q88.24 151.60000000000002 108.24 167.60000000000002 L280 309.4 Q300 325.4 320 309.4 L484.76 167.60000000000002 Q504.76 151.60000000000002 504.76 174.60000000000002 L504.76 421.0"/><path opacity="0.5088703125" d="M89.61999999999999 420.25 L89.61999999999999 177.05 Q89.61999999999999 154.05 109.61999999999999 170.05 L280 310.95 Q300 326.95 320 310.95 L483.38 170.05 Q503.38 154.05 503.38 177.05 L503.38 420.25"/><path opacity="0.52078125" d="M91.0 419.5 L91.0 179.5 Q91.0 156.5 111.0 172.5 L280 312.5 Q300 328.5 320 312.5 L482.0 172.5 Q502.0 156.5 502.0 179.5 L502.0 419.5"/><path opacity="0.5329328125" d="M92.38 418.75 L92.38 181.95 Q92.38 158.95 112.38 174.95 L280 314.05 Q300 330.05 320 314.05 L480.62 174.95 Q500.62 158.95 500.62 181.95 L500.62 418.75"/><path opacity="0.5453250000000001" d="M93.75999999999999 418.0 L93.75999999999999 184.4 Q93.75999999999999 161.4 113.75999999999999 177.4 L280 315.6 Q300 331.6 320 315.6 L479.24 177.4 Q499.24 161.4 499.24 184.4 L499.24 418.0"/><path opacity="0.5579578125" d="M95.14 417.25 L95.14 186.85000000000002 Q95.14 163.85000000000002 115.14 179.85000000000002 L280 317.15 Q300 333.15 320 317.15 L477.86 179.85000000000002 Q497.86 163.85000000000002 497.86 186.85000000000002 L497.86 417.25"/><path opacity="0.57083125" d="M96.52 416.5 L96.52 189.3 Q96.52 166.3 116.52 182.3 L280 318.7 Q300 334.7 320 318.7 L476.48 182.3 Q496.48 166.3 496.48 189.3 L496.48 416.5"/><path opacity="0.5839453125" d="M97.89999999999999 415.75 L97.89999999999999 191.75 Q97.89999999999999 168.75 117.89999999999999 184.75 L280 320.25 Q300 336.25 320 320.25 L475.1 184.75 Q495.1 168.75 495.1 191.75 L495.1 415.75"/><path opacity="0.5972999999999999" d="M99.28 415.0 L99.28 194.20000000000002 Q99.28 171.20000000000002 119.28 187.20000000000002 L280 321.8 Q300 337.8 320 321.8 L473.72 187.20000000000002 Q493.72 171.20000000000002 493.72 194.20000000000002 L493.72 415.0"/><path opacity="0.6108953125000001" d="M100.66 414.25 L100.66 196.65 Q100.66 173.65 120.66 189.65 L280 323.35 Q300 339.35 320 323.35 L472.34000000000003 189.65 Q492.34000000000003 173.65 492.34000000000003 196.65 L492.34000000000003 414.25"/><path opacity="0.6247312500000001" d="M102.03999999999999 413.5 L102.03999999999999 199.10000000000002 Q102.03999999999999 176.10000000000002 122.03999999999999 192.10000000000002 L280 324.9 Q300 340.9 320 324.9 L470.96000000000004 192.10000000000002 Q490.96000000000004 176.10000000000002 490.96000000000004 199.10000000000002 L490.96000000000004 413.5"/><path opacity="0.6388078125000001" d="M103.41999999999999 412.75 L103.41999999999999 201.55 Q103.41999999999999 178.55 123.41999999999999 194.55 L280 326.45 Q300 342.45 320 326.45 L469.58000000000004 194.55 Q489.58000000000004 178.55 489.58000000000004 201.55 L489.58000000000004 412.75"/><path opacity="0.653125" d="M104.8 412.0 L104.8 204.0 Q104.8 181.0 124.8 197.0 L280 328.0 Q300 344.0 320 328.0 L468.2 197.0 Q488.2 181.0 488.2 204.0 L488.2 412.0"/><path opacity="0.6676828125" d="M106.17999999999999 411.25 L106.17999999999999 206.45000000000002 Q106.17999999999999 183.45000000000002 126.17999999999999 199.45000000000002 L280 329.55 Q300 345.55 320 329.55 L466.82 199.45000000000002 Q486.82 183.45000000000002 486.82 206.45000000000002 L486.82 411.25"/><path opacity="0.68248125" d="M107.55999999999999 410.5 L107.55999999999999 208.9 Q107.55999999999999 185.9 127.55999999999999 201.9 L280 331.1 Q300 347.1 320 331.1 L465.44 201.9 Q485.44 185.9 485.44 208.9 L485.44 410.5"/><path opacity="0.6975203125" d="M108.94 409.75 L108.94 211.35000000000002 Q108.94 188.35000000000002 128.94 204.35000000000002 L280 332.65 Q300 348.65 320 332.65 L464.06 204.35000000000002 Q484.06 188.35000000000002 484.06 211.35000000000002 L484.06 409.75"/><path opacity="0.7128000000000001" d="M110.32 409.0 L110.32 213.8 Q110.32 190.8 130.32 206.8 L280 334.2 Q300 350.2 320 334.2 L462.68 206.8 Q482.68 190.8 482.68 213.8 L482.68 409.0"/><path opacity="0.7283203125" d="M111.69999999999999 408.25 L111.69999999999999 216.25 Q111.69999999999999 193.25 131.7 209.25 L280 335.75 Q300 351.75 320 335.75 L461.3 209.25 Q481.3 193.25 481.3 216.25 L481.3 408.25"/><path opacity="0.7440812499999999" d="M113.08 407.5 L113.08 218.70000000000002 Q113.08 195.70000000000002 133.07999999999998 211.70000000000002 L280 337.3 Q300 353.3 320 337.3 L459.92 211.70000000000002 Q479.92 195.70000000000002 479.92 218.70000000000002 L479.92 407.5"/><path opacity="0.7600828125" d="M114.46 406.75 L114.46 221.15 Q114.46 198.15 134.45999999999998 214.15 L280 338.85 Q300 354.85 320 338.85 L458.54 214.15 Q478.54 198.15 478.54 221.15 L478.54 406.75"/><path opacity="0.7763249999999999" d="M115.83999999999999 406.0 L115.83999999999999 223.60000000000002 Q115.83999999999999 200.60000000000002 135.83999999999997 216.60000000000002 L280 340.4 Q300 356.4 320 340.4 L457.16 216.60000000000002 Q477.16 200.60000000000002 477.16 223.60000000000002 L477.16 406.0"/><path opacity="0.7928078125000001" d="M117.22 405.25 L117.22 226.05 Q117.22 203.05 137.22 219.05 L280 341.95 Q300 357.95 320 341.95 L455.78 219.05 Q475.78 203.05 475.78 226.05 L475.78 405.25"/><path opacity="0.80953125" d="M118.6 404.5 L118.6 228.5 Q118.6 205.5 138.6 221.5 L280 343.5 Q300 359.5 320 343.5 L454.4 221.5 Q474.4 205.5 474.4 228.5 L474.4 404.5"/><path opacity="0.8264953125" d="M119.97999999999999 403.75 L119.97999999999999 230.95000000000002 Q119.97999999999999 207.95000000000002 139.98 223.95000000000002 L280 345.05 Q300 361.05 320 345.05 L453.02 223.95000000000002 Q473.02 207.95000000000002 473.02 230.95000000000002 L473.02 403.75"/><path opacity="0.8437" d="M121.35999999999999 403.0 L121.35999999999999 233.4 Q121.35999999999999 210.4 141.35999999999999 226.4 L280 346.6 Q300 362.6 320 346.6 L451.64 226.4 Q471.64 210.4 471.64 233.4 L471.64 403.0"/><path opacity="0.8611453124999999" d="M122.74 402.25 L122.74 235.85000000000002 Q122.74 212.85000000000002 142.74 228.85000000000002 L280 348.15 Q300 364.15 320 348.15 L450.26 228.85000000000002 Q470.26 212.85000000000002 470.26 235.85000000000002 L470.26 402.25"/><path opacity="0.8788312500000001" d="M124.11999999999999 401.5 L124.11999999999999 238.3 Q124.11999999999999 215.3 144.12 231.3 L280 349.7 Q300 365.7 320 349.7 L448.88 231.3 Q468.88 215.3 468.88 238.3 L468.88 401.5"/><path opacity="0.8967578125" d="M125.49999999999999 400.75 L125.49999999999999 240.75 Q125.49999999999999 217.75 145.5 233.75 L280 351.25 Q300 367.25 320 351.25 L447.5 233.75 Q467.5 217.75 467.5 240.75 L467.5 400.75"/><path opacity="0.914925" d="M126.88 400.0 L126.88 243.20000000000002 Q126.88 220.20000000000002 146.88 236.20000000000002 L280 352.8 Q300 368.8 320 352.8 L446.12 236.20000000000002 Q466.12 220.20000000000002 466.12 243.20000000000002 L466.12 400.0"/><path opacity="0.9333328125000001" d="M128.26 399.25 L128.26 245.65 Q128.26 222.65 148.26 238.65 L280 354.35 Q300 370.35 320 354.35 L444.74 238.65 Q464.74 222.65 464.74 245.65 L464.74 399.25"/><path opacity="0.95198125" d="M129.64 398.5 L129.64 248.10000000000002 Q129.64 225.10000000000002 149.64 241.10000000000002 L280 355.9 Q300 371.9 320 355.9 L443.36 241.10000000000002 Q463.36 225.10000000000002 463.36 248.10000000000002 L463.36 398.5"/><path opacity="0.9708703125" d="M131.01999999999998 397.75 L131.01999999999998 250.55 Q131.01999999999998 227.55 151.01999999999998 243.55 L280 357.45 Q300 373.45 320 357.45 L441.98 243.55 Q461.98 227.55 461.98 250.55 L461.98 397.75"/><path opacity="0.99" d="M132.39999999999998 397.0 L132.39999999999998 253.0 Q132.39999999999998 230.0 152.39999999999998 246.0 L280 359.0 Q300 375.0 320 359.0 L440.6 246.0 Q460.6 230.0 460.6 253.0 L460.6 397.0"/></svg></section>
+<div class="light"><section id="about">
+<div><small>About Megaplex</small><h2>Malaysian roots.<br>Regional ambition.</h2>
+<p>Chua Qin Peng founded Megaplex in Malaysia in 2025. We bring independent brands together under one team. Each brand has its own name, packaging and voice. Behind the scenes, we share the tools for sales, packing and delivery.</p></div>
+<div><h3>Our vision</h3><p>We want Malaysian brands to earn a place in households across Southeast Asia, with products people come back for.</p>
+<h3>Our mission</h3><p>We bring promising products to market by combining brand design, direct sales and technology that makes ordering and delivery simpler.</p></div>
+</section></div>
+<section id="work"><small>Our work</small><h2>From idea to order<b>.</b></h2>
+<article><small>01</small><h3>Brands</h3><p>We give each product its own identity, from the name on a label to the way customers see it online.</p></article>
+<article><small>02</small><h3>Commerce</h3><p>For seasonal collections and corporate gifts, we use pre-orders to plan quantities before production starts.</p></article>
+<article><small>03</small><h3>Technology</h3><p>We turn online orders into packing lists grouped by delivery area, so the team knows what goes where.</p></article></section>
+<section id="approach"><small>Our approach</small><h2>Build. Operate. <b>Scale.</b></h2>
 <div class="steps">
-<article><small>01</small><h3>Build the brand</h3><p>We give each brand its own look and voice, from the first product photo to the label on the box.</p></article>
-<article><small>02</small><h3>Simplify orders</h3><p>We bring product choices, quantities and delivery details together so each order is easy to check.</p></article>
-<article><small>03</small><h3>Plan delivery</h3><p>We group orders by destination and delivery window so the team knows what to pack and when to send it.</p></article>
+<div><small>01 &nbsp; / &nbsp; Build</small><h3>Start small.</h3><p>We test a product with a limited release. Pre-orders tell us how much to make. Customer feedback tells us what to change.</p></div>
+<div><small>02 &nbsp; / &nbsp; Operate</small><h3>Make it reliable.</h3><p>We match each order to a production batch, check the packaging and plan delivery around the promised time.</p></div>
+<div><small>03 &nbsp; / &nbsp; Scale</small><h3>Follow demand.</h3><p>We look for repeat orders, healthy margins and consistent quality before increasing batch sizes or reaching new markets.</p></div>
 </div></section>
-</main>
-<footer>© 2026 Megaplex Enterprise<a href="#top">Back to top ↑</a></footer>
-</body>
-</html>
+<section id="focus"><small>Product development</small><h2>Where we’re focused<b>.</b></h2>
+<details open><summary>Small-batch food</summary><p>A homemade recipe takes careful planning to reach more customers. For a chilled dessert, we start with how many portions the kitchen can prepare and how far each batch can travel in its delivery window.</p></details>
+<details><summary>Seasonal collections</summary><p>For festive snacks and limited editions, we work backwards from the celebration date. A clear order deadline gives producers time to source ingredients, prepare each batch and pack gifts ahead of the occasion.</p></details>
+<details><summary>Corporate gifts</summary><p>For staff appreciation and client gifts, the starting points are budget per box, quantity and arrival date. From there we plan the product mix, personalised packaging and delivery to one office or multiple addresses.</p></details>
+</section>
+<div class="light"><section><div><small>Our principles</small><h2>What we stand for.</h2></div>
+<div><h3>Integrity and ownership</h3><p>Set clear expectations on price, quantities and delivery. If something changes, tell the customer early and take responsibility for the next step.</p>
+<h3>Quality and ingenuity</h3><p>Keep what customers love about the product. Improve the work around it, whether that means a better box, a simpler order form or less waste per batch.</p></div></section></div></main>
+<footer>© 2027 Megaplex Enterprise<a href="#top">Back to top ↑</a></footer></body></html>
